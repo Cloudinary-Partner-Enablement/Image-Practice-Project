@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160">
+  <rect x="4" y="4" width="472" height="152" rx="26" fill="#ffffff" fill-opacity="0.94"/>
+  <!-- mark: sun over two meadow hills -->
+  <circle cx="74" cy="58" r="15" fill="#e9a23b"/>
+  <path d="M26 118 C 44 82, 78 78, 100 100 C 112 111, 120 114, 128 118 Z" fill="#2f6b4f"/>
+  <path d="M62 118 C 82 92, 112 90, 132 106 C 138 111, 142 114, 146 118 Z" fill="#4d9a73"/>
+  <rect x="26" y="116" width="120" height="4" rx="2" fill="#2f6b4f"/>
+  <!-- wordmark -->
+  <text x="160" y="84" font-family="Georgia, 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#24523c">Meadowlane</text>
+  <text x="162" y="110" font-family="'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" letter-spacing="4.5" fill="#6b7f72">OUTDOOR &amp; HOME</text>
+</svg>
